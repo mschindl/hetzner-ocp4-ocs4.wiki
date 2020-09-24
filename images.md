@@ -1,0 +1,1 @@
+![](http://spvgg-hoehenkirchen-hockey.de/wp-content/uploads/2020/09/auth_passwd.png)
